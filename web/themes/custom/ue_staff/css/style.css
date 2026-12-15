@@ -22,3 +22,20 @@
   margin-top: 1rem;
   border: 2px solid #041e42;
 }
+.copy-email-btn {
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  border: 1px solid #041e42;
+  background-color: #ffffff;
+  color: #041e42;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.copy-email-btn:hover,
+.copy-email-btn.is-copied {
+  background-color: #041e42;
+  color: #ffffff;
+}
