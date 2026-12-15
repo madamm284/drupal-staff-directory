@@ -8,6 +8,9 @@ A self-directed prototype built in **Drupal 11** (using **DDEV**, **Composer**, 
 * **Dynamic Directory View (`/ue_staff_directory`):** Responsive **Grid** view built using Drupal **Views** to query and display published staff profiles.
 * **Custom Sub-Theme (`ue_staff`):** Built on top of the **Olivero** base theme (`web/themes/custom/ue_staff`) with custom CSS (`style.css`) for Flexbox card layout, brand accent borders, and circular avatar framing (`object-position: top center`).
 * **Configuration Management:** Full site configuration exported to YAML (`.yml`) files via Drush (`drush config:export`) for Git-based version control.
+- **AJAX-Enabled Exposed Filters:** Live search and filtering by job title and department without full page reloads, improving user experience.
+- **Interactive jQuery Enhancements (`Drupal.behaviors` & `once`):** Custom JavaScript library attached via `ue_staff.libraries.yml` providing an accessible one-click "Copy" button for staff email addresses that persists seamlessly across AJAX view updates.
+
 
 ## Tech Stack
 
@@ -16,6 +19,8 @@ A self-directed prototype built in **Drupal 11** (using **DDEV**, **Composer**, 
 * **Development Environment:** DDEV (Docker containers: Nginx, MariaDB), GitHub Codespaces
 * **Frontend & Templating:** HTML5, CSS3, Twig, Olivero Base Theme
 * **Version Control:** Git & GitHub
+- **Frontend & Templating:** HTML5, CSS3, JavaScript (ES6+), jQuery (`Drupal.behaviors`, `once`), AJAX, Twig, Olivero Base Theme
+
 
 ## Visual Comparison (Before & After Custom CSS)
 
