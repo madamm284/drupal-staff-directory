@@ -30,6 +30,10 @@ A self-directed prototype built in **Drupal 11** (using **DDEV**, **Composer**, 
 
 ### 2. Custom Sub-Theme (`ue_staff`) with Custom CSS (After Styling)
 <img width="990" height="436" alt="Screenshot 2026-11-17 160335" src="https://github.com/user-attachments/assets/d7407254-9be6-4242-abc5-617bebbfee19" />
+### 3. AJAX Filters & Interactive jQuery Copy Button
+<img width="976" height="599" alt="image" src="https://github.com/user-attachments/assets/6e45a1a9-3d12-4f62-b088-35263f0a363f" />
+<img width="1000" height="488" alt="image" src="https://github.com/user-attachments/assets/6458c351-5821-4c73-9e0d-07274a1d87bb" />
+
 
 
 <img width="990" height="436" alt="Screenshot 2026-11-17 160335" src="https://github.com/user-attachments/assets/cb037412-196f-4e5e-a64a-790bf69e4a12" />
